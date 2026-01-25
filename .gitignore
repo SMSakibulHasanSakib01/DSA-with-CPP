@@ -1,0 +1,8 @@
+# Ignore compiled Windows executables and common build artifacts
+*.exe
+*.o
+*.obj
+
+# Editor/temp files
+*.swp
+*.~
